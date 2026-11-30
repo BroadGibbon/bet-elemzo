@@ -1,0 +1,37 @@
+{
+  "seccode": "O3PNRS",
+  "isin": "NL0015002I61",
+  "bevezetes_datuma": "2026. nov. 27.",
+  "kereskedes_penzneme": "EUR",
+  "nevertek": "2 EUR",
+  "bevezetett_mennyiseg": "4 017 900",
+  "kapitalizacio_m_ft": "13 963",
+  "tulajdonosok": [
+    {
+      "nev": "QED Investments Limited",
+      "tulajdoni_hanyad": "13.71%",
+      "darabszam": "550964"
+    },
+    {
+      "nev": "Dr. Péter OSZKÓ (directly and indirectly through OXO Legacy Partners Zrt.)",
+      "tulajdoni_hanyad": "8.78%",
+      "darabszam": "352798"
+    },
+    {
+      "nev": "Docler Holding S.á.r.l",
+      "tulajdoni_hanyad": "6.47%",
+      "darabszam": "260000"
+    },
+    {
+      "nev": "BPP Beteiligungs- und Beratungs-GmbH",
+      "tulajdoni_hanyad": "5.97%",
+      "darabszam": "240000"
+    }
+  ],
+  "kozkezhanyad": "65.07%",
+  "kozkezhanyad_frissitve": "2026. nov. 27.",
+  "igazgatosag": "dr. Oszkó Péter (elnök), Siliga Valéria, dr. Héjja Róbert István, Freész Gergely, Bojtor Tamás, Illés Richárd",
+  "vallalatvezetes": "dr. Oszkó Péter (vezérigazgató), Bojtor Tamás (Finance Director)",
+  "felugyelobizottsag": "dr. Gere Dávid Mihály (elnök), Kőrösi Krisztián, Leon Diepenhorst",
+  "cegvezetes_frissitve": "2026. aug. 24."
+}
