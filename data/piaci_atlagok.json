@@ -1,19 +1,19 @@
 {
   "piac_egesz": {
-    "roe_median": 0.1137501708520235,
-    "roa_median": 0.04148942116850094,
-    "tokeattetel_median": 1.1883020730503455,
-    "pe_median": 9.407706997994069,
-    "pbv_median": 1.1929864616255483,
-    "cegek_szama": 53
+    "roe_median": 0.1114330506119456,
+    "roa_median": 0.040294505009597914,
+    "tokeattetel_median": 1.2229464199552087,
+    "pe_median": 8.165252840765694,
+    "pbv_median": 1.235817626618503,
+    "cegek_szama": 54
   },
   "szektorok": {
     "Bank és pénzügyi szolgáltatás": {
       "roe_median": 0.11543589184210207,
       "roa_median": 0.02523436208096199,
       "tokeattetel_median": 7.07505222539185,
-      "pe_median": 5.618558380902957,
-      "pbv_median": 0.8113053036638428,
+      "pe_median": 5.7871151323300465,
+      "pbv_median": 0.8332324740331358,
       "cegek_szama": 7,
       "tagok": [
         "BET",
@@ -29,8 +29,8 @@
       "roe_median": 0.1343939487070221,
       "roa_median": 0.017942606586752403,
       "tokeattetel_median": 6.979989682703824,
-      "pe_median": 7.276558691258212,
-      "pbv_median": 1.1272258043052836,
+      "pe_median": 7.157270843860536,
+      "pbv_median": 1.1087466927592955,
       "cegek_szama": 2,
       "tagok": [
         "CIGPANNONIA",
@@ -38,14 +38,15 @@
       ]
     },
     "Egyéb szolgáltatás": {
-      "roe_median": 0.18774154941689125,
-      "roa_median": 0.06276723074232755,
-      "tokeattetel_median": 2.812583145911991,
-      "pe_median": 23.100235827691087,
-      "pbv_median": 3.5895968756800087,
-      "cegek_szama": 4,
+      "roe_median": 0.1527889210575433,
+      "roa_median": 0.0998107985370174,
+      "tokeattetel_median": 1.257590766860072,
+      "pe_median": 25.751747872693958,
+      "pbv_median": 3.5370172734011422,
+      "cegek_szama": 5,
       "tagok": [
         "DHGROUP",
+        "O3PNRS",
         "ORMESTER",
         "PENSUM",
         "VERTIKAL"
@@ -55,8 +56,8 @@
       "roe_median": 0.07631064758949874,
       "roa_median": 0.04801247546536657,
       "tokeattetel_median": 1.0468364969804471,
-      "pe_median": 23.161475715415023,
-      "pbv_median": 1.4975347191413237,
+      "pe_median": 23.31903677470356,
+      "pbv_median": 1.5077220301558907,
       "cegek_szama": 4,
       "tagok": [
         "ALTEO",
@@ -69,8 +70,8 @@
       "roe_median": 0.25965552160565153,
       "roa_median": 0.14459779501669326,
       "tokeattetel_median": 0.7656647180545137,
-      "pe_median": 10.300378047454371,
-      "pbv_median": 2.6183825257372124,
+      "pe_median": 11.06008578310125,
+      "pbv_median": 2.845528427549679,
       "cegek_szama": 2,
       "tagok": [
         "GOODWILLPHRM",
@@ -81,8 +82,8 @@
       "roe_median": 0.09381425984438466,
       "roa_median": 0.043473466266433565,
       "tokeattetel_median": 0.7170920834356102,
-      "pe_median": 2.315124568626016,
-      "pbv_median": 0.4245436928508247,
+      "pe_median": 2.557028450779216,
+      "pbv_median": 0.5014079252876353,
       "cegek_szama": 8,
       "tagok": [
         "AMIXA",
@@ -99,8 +100,8 @@
       "roe_median": 0.059412248226524446,
       "roa_median": 0.04120143027474886,
       "tokeattetel_median": 0.733353154694248,
-      "pe_median": 9.970584926877311,
-      "pbv_median": 0.5638629691587056,
+      "pe_median": 9.742773304308013,
+      "pbv_median": 0.5470759089604476,
       "cegek_szama": 8,
       "tagok": [
         "AKKO",
@@ -117,8 +118,8 @@
       "roe_median": -0.19842605888594364,
       "roa_median": -0.07568101709419124,
       "tokeattetel_median": 1.426991953284938,
-      "pe_median": 2.6843762491862813,
-      "pbv_median": 1.6442988844250532,
+      "pe_median": 2.996911692067379,
+      "pbv_median": 1.610667319955303,
       "cegek_szama": 5,
       "tagok": [
         "ANY",
@@ -132,8 +133,8 @@
       "roe_median": 0.08860206379095964,
       "roa_median": 0.033660753418632255,
       "tokeattetel_median": 2.192332559435312,
-      "pe_median": 17.87442657182407,
-      "pbv_median": 1.5104237483975194,
+      "pe_median": 18.06314682580343,
+      "pbv_median": 1.475332745332963,
       "cegek_szama": 4,
       "tagok": [
         "AUTOWALLIS",
@@ -156,9 +157,9 @@
     "Telekommunikáció és IT": {
       "roe_median": 0.21303241928230873,
       "roa_median": 0.07259118729671274,
-      "tokeattetel_median": 1.1238581613762733,
-      "pe_median": 12.313695616471149,
-      "pbv_median": 2.766197545176933,
+      "tokeattetel_median": 1.7484862301586128,
+      "pe_median": 11.994294622293564,
+      "pbv_median": 2.756658932952185,
       "cegek_szama": 5,
       "tagok": [
         "4IG",
@@ -172,8 +173,8 @@
       "roe_median": 0.166579183261274,
       "roa_median": 0.09937509629032285,
       "tokeattetel_median": 1.2459887801074363,
-      "pe_median": -13.555456322871965,
-      "pbv_median": 3.6585861651994054,
+      "pe_median": -18.242011569830755,
+      "pbv_median": 3.703589346845082,
       "cegek_szama": 2,
       "tagok": [
         "CIVITA",
@@ -181,11 +182,11 @@
       ]
     },
     "Építőipar": {
-      "roe_median": -0.06126410795841674,
-      "roa_median": -0.00859948638710258,
-      "tokeattetel_median": 6.124158955620884,
-      "pe_median": -33.35484757698872,
-      "pbv_median": 2.043454982893172,
+      "roe_median": -0.05794238689368512,
+      "roa_median": -0.008853757807603627,
+      "tokeattetel_median": 5.544383543440061,
+      "pe_median": -33.34682680416419,
+      "pbv_median": 1.9321947403635906,
       "cegek_szama": 1,
       "tagok": [
         "UBM"
