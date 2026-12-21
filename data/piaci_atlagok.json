@@ -3,8 +3,8 @@
     "roe_median": 0.1114330506119456,
     "roa_median": 0.040294505009597914,
     "tokeattetel_median": 1.2229464199552087,
-    "pe_median": 9.672649899461321,
-    "pbv_median": 1.2557904367456707,
+    "pe_median": 9.43601269896799,
+    "pbv_median": 1.2483006329479829,
     "cegek_szama": 54
   },
   "szektorok": {
@@ -12,7 +12,7 @@
       "roe_median": 0.11543589184210207,
       "roa_median": 0.02523436208096199,
       "tokeattetel_median": 7.07505222539185,
-      "pe_median": 5.955671883757135,
+      "pe_median": 6.838238269725445,
       "pbv_median": 0.7893781332945498,
       "cegek_szama": 7,
       "tagok": [
@@ -29,8 +29,8 @@
       "roe_median": 0.1343939487070221,
       "roa_median": 0.017942606586752403,
       "tokeattetel_median": 6.979989682703824,
-      "pe_median": 6.89483757958565,
-      "pbv_median": 1.0680926473581211,
+      "pe_median": 6.656261884790299,
+      "pbv_median": 1.0311344242661447,
       "cegek_szama": 2,
       "tagok": [
         "CIGPANNONIA",
@@ -41,7 +41,7 @@
       "roe_median": 0.1527889210575433,
       "roa_median": 0.0998107985370174,
       "tokeattetel_median": 1.257590766860072,
-      "pe_median": 24.847981570895506,
+      "pe_median": 24.63934290763354,
       "pbv_median": 3.406678637544155,
       "cegek_szama": 5,
       "tagok": [
@@ -56,8 +56,8 @@
       "roe_median": 0.07631064758949874,
       "roa_median": 0.04801247546536657,
       "tokeattetel_median": 1.0468364969804471,
-      "pe_median": 22.846353596837947,
-      "pbv_median": 1.47716009711219,
+      "pe_median": 22.373670418972335,
+      "pbv_median": 1.4465981640684897,
       "cegek_szama": 4,
       "tagok": [
         "ALTEO",
@@ -70,8 +70,8 @@
       "roe_median": 0.25965552160565153,
       "roa_median": 0.14459779501669326,
       "tokeattetel_median": 0.7656647180545137,
-      "pe_median": 12.054863957642024,
-      "pbv_median": 3.136944328402784,
+      "pe_median": 12.795646897499033,
+      "pbv_median": 3.3558926450838027,
       "cegek_szama": 2,
       "tagok": [
         "GOODWILLPHRM",
@@ -82,8 +82,8 @@
       "roe_median": 0.09381425984438466,
       "roa_median": 0.043473466266433565,
       "tokeattetel_median": 0.7170920834356102,
-      "pe_median": 2.6800140187978743,
-      "pbv_median": 0.4789395053151353,
+      "pe_median": 2.7951782519746167,
+      "pbv_median": 0.5086714622669887,
       "cegek_szama": 8,
       "tagok": [
         "AMIXA",
@@ -101,7 +101,7 @@
       "roa_median": 0.04120143027474886,
       "tokeattetel_median": 0.733353154694248,
       "pe_median": 11.223548851008447,
-      "pbv_median": 0.6032909153954704,
+      "pbv_median": 0.6920739754377214,
       "cegek_szama": 8,
       "tagok": [
         "AKKO",
@@ -118,8 +118,8 @@
       "roe_median": -0.19842605888594364,
       "roa_median": -0.07568101709419124,
       "tokeattetel_median": 1.426991953284938,
-      "pe_median": 3.029211426809177,
-      "pbv_median": 1.5780353042790312,
+      "pe_median": 3.01225275091217,
+      "pbv_median": 1.6219227549717905,
       "cegek_szama": 5,
       "tagok": [
         "ANY",
@@ -133,8 +133,8 @@
       "roe_median": 0.08860206379095964,
       "roa_median": 0.033660753418632255,
       "tokeattetel_median": 2.192332559435312,
-      "pe_median": 17.92160663531891,
-      "pbv_median": 1.4924301531802349,
+      "pe_median": 17.73288638133955,
+      "pbv_median": 1.3873643205873822,
       "cegek_szama": 4,
       "tagok": [
         "AUTOWALLIS",
@@ -158,8 +158,8 @@
       "roe_median": 0.21303241928230873,
       "roa_median": 0.07259118729671274,
       "tokeattetel_median": 1.7484862301586128,
-      "pe_median": 11.92789022300059,
-      "pbv_median": 2.741397153392588,
+      "pe_median": 11.844884723884372,
+      "pbv_median": 2.722319928943092,
       "cegek_szama": 5,
       "tagok": [
         "4IG",
@@ -173,8 +173,8 @@
       "roe_median": 0.166579183261274,
       "roa_median": 0.09937509629032285,
       "tokeattetel_median": 1.2459887801074363,
-      "pe_median": -18.367837301192818,
-      "pbv_median": 3.659849598348636,
+      "pe_median": -18.462206599714364,
+      "pbv_median": 3.627044786976301,
       "cegek_szama": 2,
       "tagok": [
         "CIVITA",
@@ -185,8 +185,8 @@
       "roe_median": -0.05794238689368512,
       "roa_median": -0.008853757807603627,
       "tokeattetel_median": 5.544383543440061,
-      "pe_median": -36.83661100459997,
-      "pbv_median": 2.1344011666807106,
+      "pe_median": -36.44885720455155,
+      "pbv_median": 2.1119337859788083,
       "cegek_szama": 1,
       "tagok": [
         "UBM"

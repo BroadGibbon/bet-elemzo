@@ -4,27 +4,17 @@
   "bevezetes_datuma": "2011. febr. 15.",
   "kereskedes_penzneme": "HUF",
   "nevertek": "25 HUF",
-  "bevezetett_mennyiseg": "40 026 239",
+  "bevezetett_mennyiseg": "69 865 751",
   "kapitalizacio_m_ft": null,
   "tulajdonosok": [
     {
       "nev": "MEVINVEST Vagyonkezelő Kft.",
-      "tulajdoni_hanyad": "44.25%",
-      "darabszam": "17711807"
-    },
-    {
-      "nev": "LIWO FM Zrt. (korábban B + N Referencia Zrt.)",
-      "tulajdoni_hanyad": "6.54%",
-      "darabszam": "2619385"
-    },
-    {
-      "nev": "DAYTON-Invest Kft.",
-      "tulajdoni_hanyad": "5.81%",
-      "darabszam": "2325335"
+      "tulajdoni_hanyad": "68.06%",
+      "darabszam": "47551319"
     }
   ],
-  "kozkezhanyad": "43.4%",
-  "kozkezhanyad_frissitve": "2026. aug. 31.",
+  "kozkezhanyad": "31.94%",
+  "kozkezhanyad_frissitve": "2026. dec. 18.",
   "igazgatosag": null,
   "vallalatvezetes": "GERŐ János (vezérigazgató)",
   "felugyelobizottsag": null,
